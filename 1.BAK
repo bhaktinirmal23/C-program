@@ -1,0 +1,9 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+int h;
+printf("enter the hello");
+scanf("%d",h);
+getch();
+}
